@@ -1,6 +1,6 @@
 FROM alpine:3.23.4
 
-ARG TYPSTYLE_VERSION=v0.15.0
+ARG TYPSTYLE_VERSION=v0.15.4
 
 RUN apk add --no-cache curl bash
 
